@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="Shenghong Lab - Never Gonna Give Up Creating" src="https://raw.githubusercontent.com/shenghong-lab/shenghong-lab/main/nice.gif" width="100%">
+<img alt="You may have a screen reader, but you still landed in Shenghong Lab. Yes, this is an 80s retro neon pixel-art gif dancing to &quot;Never Gonna Give Up Creating&quot;." src="https://raw.githubusercontent.com/shenghong-lab/shenghong-lab/main/nice.gif" width="100%">
