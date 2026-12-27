@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="Shenghong Lab - Never Gonna Give Up Creating" src="https://github.com/shenghong-lab/shenghong-lab/blob/main/nice.gif?raw=true" width="100%">
+<img alt="Shenghong Lab - Never Gonna Give Up Creating" src="https://raw.githubusercontent.com/shenghong-lab/shenghong-lab/main/nice.gif" width="100%">
